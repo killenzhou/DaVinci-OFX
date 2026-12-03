@@ -2,3 +2,4 @@
 07faf599927334451700d539100c365fb3eaf8262d0f57f23ce6cb00f0116129  SkinLabSSS-Windows-x64.zip
 90c05a646b4d99b24cbade452bcde3cb6d7a91e53451c0307c30f429b91acab0  SkinLabSSSPlus-Windows-x64.zip
 109690ee50727c2240ef220d3ce462b199af1676ae6e8ad80d3cec6372c9cd92  AutoLookMatchControlled-v0.6.5-FixedFrame-Windows-x64-CUDA.zip
+eb8bd5924d37ccfef950fc16cdf7ba044a4eee64028b248db0b920ea45c1905f  SkinLight-v1.2-Windows-x64.zip
